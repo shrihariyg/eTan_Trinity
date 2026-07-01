@@ -1,0 +1,27 @@
+# Vivado project files
+picouC_ATtiny204/picouC_ATtiny204.cache/
+picouC_ATtiny204/picouC_ATtiny204.hw/
+picouC_ATtiny204/picouC_ATtiny204.ip_user_files/
+picouC_ATtiny204/picouC_ATtiny204.runs/
+picouC_ATtiny204/picouC_ATtiny204.sim/
+picouC_ATtiny204/picouC_ATtiny204.hbs/
+picouC_ATtiny204/picouC_ATtiny204.srcs/
+
+# Vivado run logs and journals
+*.log
+*.jou
+*.str
+.Xil/
+
+# Firmware build outputs
+firmware/firmware.bin
+firmware/firmware.elf
+firmware/firmware.hex
+firmware/firmware.mem
+
+# System/IDE files
+.sixth/
+.vs/
+.idea/
+*.suo
+*.user
